@@ -2,4 +2,4 @@
 
 Published at https://snailix-project.github.io/snailix-privacy/
 
-Operator: QUOZ (PARK JUN) · contact@pickorahq.com
+Operator: QUOZ (PARK JUN) · contact@quozgames.com
